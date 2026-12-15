@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "01-id-L1228-26",
+    "root_cause": "MDL",
+    "evidence": "Frame 26 có 79 điểm LiDAR (10 frame toàn track 0 frame 0 điểm), cách 41,1 m, không gần khoảng đứt; v1 giữ nguyên ID 20121 nhưng v2 đổi 20122 -> 20007."
+  },
+  {
+    "ep": "02-id-L1103-5",
+    "root_cause": "MDL",
+    "evidence": "Frame 5 có 28 điểm LiDAR (13 frame toàn track 12-148 điểm), cách 39,9 m, không gần khoảng đứt; v1 giữ nguyên ID 20014 nhưng v2 mất 3 frame rồi đổi 20014 -> 20050."
+  },
+  {
+    "ep": "01-id-L1379-50",
+    "root_cause": "SNS",
+    "evidence": "Track 9 frame có trung vị 6 điểm LiDAR (5-9 điểm, frame 50 có 6 điểm), cách 37,5 m; cả v1 và v2 đều mất 4 frame liên tiếp rồi đổi ID tại frame 50."
+  },
+  {
+    "ep": "02-id-L1319-46",
+    "root_cause": "MDL",
+    "evidence": "Track 8 frame có trung vị 40 điểm (tới 196 điểm ở 9,7 m; frame 46 có 13 điểm ở 44,4 m); v1 giữ ID 20211 nhưng v2 bỏ sót 5 frame rồi đổi 20203 -> 20221."
+  },
+  {
+    "ep": "02-size-L1112-0",
+    "root_cause": "MDL",
+    "evidence": "Class 3 (12 frame, trung vị 714 điểm, min 59 điểm ở 25,0 m), nhãn dài 11,7 m (đúng cỡ class 3) nhưng v2 dự đoán 7,21 m (lệch 1,62x); v1 không lỗi."
+  },
+  {
+    "ep": "04-id-L1259-25",
+    "root_cause": "MDL",
+    "evidence": "Frame 25 có 15 điểm (toàn track đạt tới 144 điểm ở 13,8 m), cách 44,9 m, không gần khoảng đứt; v1 giữ ID 20149 nhưng v2 bỏ sót 4 frame rồi đổi 20139 -> 20201."
+  },
+  {
+    "ep": "04-id-P20108-16",
+    "root_cause": "MDL",
+    "evidence": "Frame 16 có 81 điểm LiDAR, cách 37,8 m, score 0,944; track v2 P20108 nhảy khớp từ L1226 sang L1190 ở 2 xe tách biệt, v1 không đổi ID."
+  },
+  {
+    "ep": "04-id-L1187-20",
+    "root_cause": "SNS",
+    "evidence": "13/16 frame của track có 0 điểm LiDAR (frame 20 có 0 điểm ở 64,7 m); cả v1 và v2 đều mất dấu 10 frame không điểm rồi mới khớp lại với ID mới."
+  },
+  {
+    "ep": "03-id-L1377-57",
+    "root_cause": "MDL",
+    "evidence": "Frame 57 có 45 điểm LiDAR (toàn track 44-49 điểm ở 36,8 m); v2 bỏ sót từ frame 54 (trước khi nhãn nhảy yaw 177° ở frame 55) rồi đổi 20252 -> 20262, v1 giữ ID 20255."
+  },
+  {
+    "ep": "01-cls-L1350-40",
+    "root_cause": "MDL",
+    "evidence": "2 frame có trung vị 94 điểm (min 56 điểm), cách 42,2 m, IoU 0,834; cả v1 và v2 đều dự đoán nhầm class 2 (nhãn class 1, kích thước 4,39x2,01x1,99 m)."
+  },
+  {
+    "ep": "01-id-L1371-49",
+    "root_cause": "MDL",
+    "evidence": "Frame 49 có 16 điểm (toàn track 12-48 điểm ở 29,8 m); v2 mất 4 frame 45-48 rồi đổi 20249 -> 20283, trong khi v1 giữ ID 20251 (ghi nhận thêm nhãn có nhảy yaw 178,8°)."
+  },
+  {
+    "ep": "03-id-P20032-7",
+    "root_cause": "LBL",
+    "evidence": "Frame 7 có 1040 điểm ở 12,8 m; P20032 khớp L1112 rồi nhảy sang L1144 đúng 1 frame (L1144 là nhãn trùng tại cùng tọa độ 2,91, -12,45 m), v1 bị lỗi y hệt."
+  },
+  {
+    "ep": "05-id-P20327-33",
+    "root_cause": "LBL",
+    "evidence": "Frame 33-34 có trung vị 38 điểm ở 59,6 m; P20327 khớp L1447 rồi nhảy sang L1459 ở frame 33 do 2 nhãn trùng khít tại tọa độ -4,82, -62,61 m (khác class 1 và 2)."
+  },
+  {
+    "ep": "04-id-L1289-23",
+    "root_cause": "MDL",
+    "evidence": "Frame 23 có 634 điểm LiDAR ở 19,0 m, không gần khoảng đứt; v1 giữ nguyên ID 20174 suốt 6 frame nhưng v2 đổi 20164 -> 20162."
+  },
+  {
+    "ep": "01-yaw-L1121-0",
+    "root_cause": "LBL",
+    "evidence": "5 frame có trung vị 203 điểm (min 68 điểm) ở 28,6 m, IoU 0,819; hướng chuyển động thực tế +90,1° khớp dự đoán v1/v2 (+89°), còn nhãn bị lật ngược -90° (lệch 180°)."
+  },
+  {
+    "ep": "04-id-P20225-39",
+    "root_cause": "MDL",
+    "evidence": "Frame 39 có 266 điểm ở 37,4 m, IoU 0,915, score 0,952; track v2 P20225 nhảy khớp từ L1358 (class 1) sang L1361 (class 2), v1 không đổi ID."
+  },
+  {
+    "ep": "01-size-L1182-8",
+    "root_cause": "MDL",
+    "evidence": "Class 3 (18 frame, trung vị 615 điểm, min 126 điểm ở 29,9 m), nhãn dài 12,26 m ổn định nhưng v2 dự đoán 7,52 m (lệch 1,63x); v1 không lỗi."
+  },
+  {
+    "ep": "03-id-L1127-18",
+    "root_cause": "MDL",
+    "evidence": "Frame 18 có 590 điểm LiDAR ở 9,6 m, không gần khoảng đứt; v1 giữ nguyên ID 20038 cả 16 frame nhưng v2 đổi 20038 -> 20066."
+  },
+  {
+    "ep": "05-id-L1471-39",
+    "root_cause": "LBL",
+    "evidence": "Tại frame 39 nhãn L1471 nhảy đột ngột khoảng cách từ 17,7 m lên 25,4 m và chiều cao từ 1,42 m lên 2,33 m (gộp 2 xe thành 1 track); cả v1 và v2 đều đổi ID tại frame 39."
+  },
+  {
+    "ep": "03-id-P20038-18",
+    "root_cause": "MDL",
+    "evidence": "Frame 18 có 593 điểm ở 11,1 m, score 0,93; track v2 P20038 nhảy khớp từ L1127 sang L1170 cách nhau hơn 13 m, trong khi v1 giữ đúng track."
+  },
+  {
+    "ep": "01-id-L1114-18",
+    "root_cause": "MDL",
+    "evidence": "Frame 18 có 58 điểm (26 frame toàn track 30-323 điểm ở 47,6 m); v1 giữ nguyên ID 20009 cả 26 frame nhưng v2 rớt 2 frame 16-17 rồi đổi 20009 -> 20115."
+  },
+  {
+    "ep": "02-id-L1221-24",
+    "root_cause": "MDL",
+    "evidence": "Frame 24 có 24 điểm (toàn track đạt tới 260 điểm ở 7,6 m), cách 36,9 m; v1 giữ ID 20119 nhưng v2 bỏ sót frame 21-23 (37-162 điểm) rồi đổi 20114 -> 20145."
+  },
+  {
+    "ep": "04-id-P20164-23",
+    "root_cause": "MDL",
+    "evidence": "Frame 23 có 529 điểm ở 18,5 m, score 0,947; track v2 P20164 nhảy khớp từ L1289 sang L1287 ở 2 xe riêng biệt, v1 không bị."
+  },
+  {
+    "ep": "01-id-P20271-54",
+    "root_cause": "LBL",
+    "evidence": "3 frame có trung vị 135 điểm ở 34,0 m; P20271 luân phiên khớp L1404 và L1385 do 2 nhãn đè lên nhau tại cùng vị trí 2,9, -34,0 m (khác class 1 và 2)."
+  },
+  {
+    "ep": "03-fp-P20000-0",
+    "root_cause": "LBL",
+    "evidence": "5 frame đầu có trung vị 2159 điểm LiDAR (min 2073 điểm) ở rất gần 3,61 m, score 0,948; cả v1 và v2 đều phát hiện xe thật kích thước 4,22x1,66 m nhưng thiếu nhãn."
+  },
+  {
+    "ep": "02-miss-L1188-9",
+    "root_cause": "MDL",
+    "evidence": "3 frame miss có trung vị 50 điểm LiDAR (min 32 điểm) ở 28,9 m, không gần khoảng đứt; v1 phát hiện đủ cả 4 frame (ID 20087) nhưng v2 bỏ sót 3 frame."
+  },
+  {
+    "ep": "03-miss-L1334-39",
+    "root_cause": "SNS",
+    "evidence": "11 frame miss có 0 điểm LiDAR ở cả 11 frame (cách 29,3 m); cả v1 và v2 đều mất dấu trong đoạn 0 điểm và cùng phát hiện lại từ frame 52 khi có 29 điểm."
+  },
+  {
+    "ep": "01-miss-L1378-43",
+    "root_cause": "SNS",
+    "evidence": "6 frame miss (43-49) có 0 điểm LiDAR ở tất cả các frame (cách 39,3 m); cả v1 và v2 đều chỉ bắt đầu phát hiện từ frame 50 khi xuất hiện 1172 điểm."
+  },
+  {
+    "ep": "01-miss-L1326-41",
+    "root_cause": "SNS",
+    "evidence": "5 frame miss có 0 điểm LiDAR ở tất cả các frame (cách 22,1 m); cả v1 và v2 đều phát hiện tốt đoạn trước (29-430 điểm) rồi cùng mất khi số điểm tụt về 0."
+  },
+  {
+    "ep": "04-miss-L1393-52",
+    "root_cause": "MDL",
+    "evidence": "3 frame miss có trung vị 90 điểm (min 26, max 164 điểm) ở 16,8 m, không gần khoảng đứt; v1 phát hiện đủ cả 5 frame (ID 20268) nhưng v2 bỏ sót 3 frame."
+  },
+  {
+    "ep": "04-miss-L1212-10",
+    "root_cause": "LBL",
+    "evidence": "Cả track 3 frame đều có 0 điểm LiDAR (0/3 frame có điểm, khoảng cách nhảy 23,7 -> 70,0 m), cả v1 và v2 đều không phát hiện — dấu hiệu nhãn ảo (cần kiểm thêm che khuất SNS)."
+  },
+  {
+    "ep": "03-miss-L1337-39",
+    "root_cause": "SNS",
+    "evidence": "14 frame miss có 0 điểm LiDAR ở 12/14 frame đầu (cách 32,7 m); cả v1 và v2 chỉ bắt đầu phát hiện từ frame 52 khi xuất hiện 15-17 điểm LiDAR."
+  },
+  {
+    "ep": "01-miss-L1207-53",
+    "root_cause": "SNS",
+    "evidence": "5 frame cuối có trung vị 7 điểm LiDAR (min 6 điểm, giảm dần từ 3212 điểm ở 3,1 m ra 38,3 m); cả v1 và v2 đều bắt đầu bỏ sót khi điểm xuống 6-7 điểm."
+  },
+  {
+    "ep": "05-miss-L1516-45",
+    "root_cause": "SNS",
+    "evidence": "3 frame miss cuối có 0 điểm LiDAR (cách 37,3 m); cả v1 và v2 đều phát hiện 4 frame trước (46-183 điểm) rồi cùng bỏ sót khi điểm đột ngột về 0."
+  },
+  {
+    "ep": "04-miss-L1242-18",
+    "root_cause": "SNS",
+    "evidence": "4 frame miss cuối có 0 điểm LiDAR (cách 42,0 m); cả v1 và v2 đều phát hiện 2 frame đầu (52-528 điểm) rồi cùng bỏ sót khi điểm về 0."
+  },
+  {
+    "ep": "02-miss-L1195-10",
+    "root_cause": "MDL",
+    "evidence": "5 frame miss có trung vị 71 điểm LiDAR (min 43, max 100 điểm) ở 19,7 m, không gần khoảng đứt; v1 phát hiện 4/5 frame (ID 20097) nhưng v2 bỏ sót cả 5 frame."
+  },
+  {
+    "ep": "04-miss-L1209-12",
+    "root_cause": "SNS",
+    "evidence": "3 frame miss cuối có 0 điểm LiDAR (cách 32,6 m); cả v1 và v2 đều phát hiện 3 frame đầu (18-988 điểm) rồi cùng mất khi điểm về 0."
+  },
+  {
+    "ep": "01-miss-L1371-45",
+    "root_cause": "MDL",
+    "evidence": "4 frame miss có trung vị 16 điểm (12-27 điểm) ở 36,3 m, không gần khoảng đứt; v1 phát hiện 3/4 frame này (46-48) nhưng v2 bỏ sót cả 4 frame."
+  },
+  {
+    "ep": "03-miss-L1265-22",
+    "root_cause": "PRC",
+    "evidence": "3 frame miss ngay sau khoảng đứt dữ liệu frame 21 (co_eps = 87 episode chồng lấn quanh khoảng đứt, cách 21,4 m); cả v1 và v2 đều phát hiện ở frame 21 rồi cùng miss từ frame 22."
+  },
+  {
+    "ep": "04-miss-L1232-17",
+    "root_cause": "SNS",
+    "evidence": "3 frame miss cuối có 0 điểm LiDAR (cách 28,1 m); cả v1 và v2 đều phát hiện 3 frame đầu (9-69 điểm) rồi cùng bỏ sót khi điểm về 0."
+  }
+]
